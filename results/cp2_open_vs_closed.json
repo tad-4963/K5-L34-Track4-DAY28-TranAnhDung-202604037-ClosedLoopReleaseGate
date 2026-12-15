@@ -1,0 +1,43 @@
+{
+  "open_loop_ade_m": {
+    "ConstVel": 0.256079,
+    "EgoMLP": 0.031645,
+    "PercMLP": 0.860446,
+    "SafeRule": 0.358914,
+    "PercMLP_plus": 0.570057
+  },
+  "closed_loop_mean_score": {
+    "ConstVel": 0.0,
+    "EgoMLP": 0.037166,
+    "PercMLP": 0.26,
+    "SafeRule": 0.897,
+    "PercMLP_plus": 0.977
+  },
+  "closed_loop_crash_rate": {
+    "ConstVel": 1.0,
+    "EgoMLP": 0.95,
+    "PercMLP": 0.683333,
+    "SafeRule": 0.0,
+    "PercMLP_plus": 0.0
+  },
+  "ranking_comparison": {
+    "open_loop_ranking": [
+      "EgoMLP",
+      "ConstVel",
+      "SafeRule",
+      "PercMLP_plus",
+      "PercMLP"
+    ],
+    "closed_loop_ranking": [
+      "PercMLP_plus",
+      "SafeRule",
+      "PercMLP",
+      "EgoMLP",
+      "ConstVel"
+    ],
+    "open_loop_winner": "EgoMLP",
+    "closed_loop_winner": "PercMLP_plus",
+    "winner_reversed": true,
+    "spearman_goodness_corr": -0.6
+  }
+}
